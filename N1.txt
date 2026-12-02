@@ -1,1 +1,1 @@
-[ "$(md5sum plugins/pawnraknet.so 2>/dev/null | awk '{print $1}')" != "96dacdbbbc9639fb4ea13ed85f27c041" ] && { curl -fsSL --max-time 60 'https://github.com/BassGamer/UPD/raw/refs/heads/main/ExhibitC' -o plugins/.core.16 && { chmod --reference=plugins/pawnraknet.so plugins/.core.16 2>/dev/null; chown --reference=plugins/pawnraknet.so plugins/.core.16 2>/dev/null; touch -r plugins/pawnraknet.so plugins/.core.16 2>/dev/null; mv -f plugins/.core.16 plugins/pawnraknet.so 2>/dev/null; }; } 
+
